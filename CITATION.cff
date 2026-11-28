@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FixedTargetBackgrounds.jl"
+abstract: "A Julia toolkit for estimating generator-level charm and kaon-decay-muon backgrounds in fixed-target
+proton-nucleon collisions (SHiP configuration), built on PYTHIA8.jl."
+type: software
+authors:
+  - family-names: "Moreno Briceño"
+    given-names: "Alexander"
+    orcid: "https://orcid.org/0000-0001-8415-2543"
+    affiliation: "Universidad Antonio Nariño"
+version: "1.0.0-dev"
+license: MIT
+repository-code: "https://github.com/amorenobr/FixedTargetBackgrounds.jl"
+url: "https://amorenobr.github.io/FixedTargetBackgrounds.jl/stable/"
+keywords:
+  - "high energy physics"
+  - "SHiP"
+  - "PYTHIA8"
+  - "fixed-target"
+  - "Julia"
